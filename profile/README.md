@@ -6,6 +6,10 @@
 
 Official chapter presence for the ACM community at BIT Mesra, covering competitive programming, hackathons, software engineering, open source, technical learning, research, and student developer communities.
 
+---
+[![Visitors](https://api.visitorbadge.io/api/combined?path=https%3A%2F%2Fgithub.com%2Facm-bitmesra&countColor=%23263759&style=flat-square&labelStyle=upper)](https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Facm-bitmesra)
+---
+
 ## Explore ACM BIT Mesra
 
 - 🌐 Website: https://acmbitm.campsy.app
