@@ -12,7 +12,7 @@ Official chapter presence for the ACM community at BIT Mesra, covering competiti
 
 ## Explore ACM BIT Mesra
 
-- 🌐 Website: https://acmbitm.campsy.app
+- 🌐 Website: https://acm.bitmesra.ac.in
 - 💻 GitHub: https://github.com/acm-bitmesra
 - 💼 LinkedIn: https://www.linkedin.com/company/acmbitm/
 - 📸 Instagram: https://www.instagram.com/acmbitm
